@@ -1,0 +1,38 @@
+{
+  "smoke": {
+    "dimensions": [
+      3,
+      8
+    ],
+    "repeats": 1,
+    "iterations": 2,
+    "seed": 202680
+  },
+  "pilot": {
+    "dimensions": [
+      4,
+      16,
+      64,
+      128
+    ],
+    "repeats": 1,
+    "iterations": 1,
+    "seed": 202681
+  },
+  "main": {
+    "dimensions": [
+      2,
+      3,
+      4,
+      6,
+      8,
+      16,
+      32,
+      64,
+      128
+    ],
+    "repeats": 3,
+    "iterations": 6,
+    "seed": 202682
+  }
+}

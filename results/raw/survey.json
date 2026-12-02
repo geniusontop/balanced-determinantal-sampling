@@ -1,0 +1,276 @@
+{
+  "site_by_variable": [
+    [
+      2,
+      1
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      -3,
+      0
+    ]
+  ],
+  "gram": [
+    [
+      5,
+      3,
+      -6
+    ],
+    [
+      3,
+      2,
+      -3
+    ],
+    [
+      -6,
+      -3,
+      9
+    ]
+  ],
+  "population_totals": [
+    0,
+    2
+  ],
+  "designs": {
+    "independent": {
+      "signed_edges_one_based": [],
+      "variances": [
+        14,
+        2
+      ],
+      "total_variance": 16,
+      "matching_weight": 0,
+      "sample_law": [
+        {
+          "inclusion_bits": [
+            0,
+            0,
+            0
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            0,
+            0
+          ]
+        },
+        {
+          "inclusion_bits": [
+            0,
+            0,
+            1
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            -6,
+            0
+          ]
+        },
+        {
+          "inclusion_bits": [
+            0,
+            1,
+            0
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            2,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            0,
+            1,
+            1
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            -4,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            0,
+            0
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            4,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            0,
+            1
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            -2,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            1,
+            0
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            6,
+            4
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            1,
+            1
+          ],
+          "probability": "1/8",
+          "ht_totals": [
+            0,
+            4
+          ]
+        }
+      ]
+    },
+    "ordinary": {
+      "signed_edges_one_based": [
+        [
+          1,
+          2,
+          -1
+        ]
+      ],
+      "variances": [
+        10,
+        0
+      ],
+      "total_variance": 10,
+      "matching_weight": 3,
+      "sample_law": [
+        {
+          "inclusion_bits": [
+            0,
+            1,
+            0
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            2,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            0,
+            1,
+            1
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            -4,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            0,
+            0
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            4,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            0,
+            1
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            -2,
+            2
+          ]
+        }
+      ]
+    },
+    "complemented": {
+      "signed_edges_one_based": [
+        [
+          1,
+          3,
+          1
+        ]
+      ],
+      "variances": [
+        2,
+        2
+      ],
+      "total_variance": 4,
+      "matching_weight": 6,
+      "sample_law": [
+        {
+          "inclusion_bits": [
+            0,
+            0,
+            0
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            0,
+            0
+          ]
+        },
+        {
+          "inclusion_bits": [
+            0,
+            1,
+            0
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            2,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            0,
+            1
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            -2,
+            2
+          ]
+        },
+        {
+          "inclusion_bits": [
+            1,
+            1,
+            1
+          ],
+          "probability": "1/4",
+          "ht_totals": [
+            0,
+            4
+          ]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools==75.8.2","wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "convact"
+version = "0.2.1"
+license = {file = "LICENSE"}
+authors = [{name = "Bilal Abid Butt"}]
+description = "Balanced determinantal sampling, Horvitz–Thompson variance and signed matching optimization"
+requires-python = ">=3.10"
+dependencies = ["numpy==2.2.6","scipy==1.15.3","networkx==3.4.2","matplotlib==3.10.9"]
+[tool.setuptools.packages.find]
+where=["src"]
+[tool.pytest.ini_options]
+pythonpath=["src"]
+testpaths=["tests"]
