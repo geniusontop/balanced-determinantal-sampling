@@ -1,12 +1,12 @@
 cff-version: 1.2.0
 message: "If you use this software, please cite the archived version."
 type: software
-title: "Reproducibility code for Balanced Determinantal Sampling Designs: When Does One Kernel Suffice?"
+title: "Single-kernel representation in determinantal sampling at half inclusion: reproducibility code and data"
 authors:
   - family-names: Butt
     given-names: Bilal Abid
     affiliation: "National Centre for Physics, Islamabad, Pakistan"
-version: "0.2.1"
+version: "0.2.2"
 license: MIT
 repository-code: "https://github.com/geniusontop/balanced-determinantal-sampling"
-abstract: "Code and recorded numerical results for balanced determinantal sampling designs, graph representability, and matching-based optimization. Includes the numerical verification scripts, tests, raw scaling measurements and figure and table generators."
+abstract: "Code and recorded numerical results for single-kernel representation in determinantal sampling at half inclusion, graph classification, and matching-based optimization. Includes the numerical verification scripts, tests, raw scaling measurements and figure and table generators."

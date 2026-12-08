@@ -1,10 +1,10 @@
-# Balanced Determinantal Sampling Designs: When Does One Kernel Suffice?
+# Single-kernel representation in determinantal sampling at half inclusion
 
 Numerical code and data for the paper by **Bilal Abid Butt**, National Centre for Physics, Islamabad, Pakistan (bilal.abid@ncp.edu.pk).
 
 ## Code availability
 
-The [public GitHub repository](https://github.com/geniusontop/balanced-determinantal-sampling) contains the source code and recorded results. The author-created code is available under the [MIT License](LICENSE).
+The [public GitHub repository](https://github.com/geniusontop/balanced-determinantal-sampling) contains the source code and recorded results. Zenodo archives the [versioned releases](https://doi.org/10.5281/zenodo.24755793). The author-created code is available under the [MIT License](LICENSE).
 
 ## Reproduce the results
 

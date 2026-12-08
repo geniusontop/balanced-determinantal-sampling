@@ -3,7 +3,7 @@ requires = ["setuptools==75.8.2","wheel==0.45.1"]
 build-backend = "setuptools.build_meta"
 [project]
 name = "convact"
-version = "0.2.1"
+version = "0.2.2"
 license = {file = "LICENSE"}
 authors = [{name = "Bilal Abid Butt"}]
 description = "Balanced determinantal sampling, Horvitz–Thompson variance and signed matching optimization"
